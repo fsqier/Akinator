@@ -1,0 +1,1 @@
+( "it's human" ( "it's girl" ( "It's small" ( "Sofia Uryvajeva" "nill" "nill" ) ( "Sofia Pshenichnaya" "nill" "nill" ) ) ( "It's teacher" ( "DED" "nill" "nill" ) ( "It's has bad habits" ( "Vitalya" "nill" "nill" ) ( "Stepa" "nill" "nill" ) ) ) ) ( "It's feeling" ( "Love" "nill" "nill" ) ( "It has long ears" ( "Rabbit" "nill" "nill" ) ( "Poltorashka" "nill" "nill" ) ) ) ) 
