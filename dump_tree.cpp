@@ -2,6 +2,9 @@
 #include "stdlib.h"
 #include "tree.h"
 
+tree_error_t tree_verificator(tree_t* tree) {
+}
+
 void tree_dump(tree_t* tree) {
     dump_in_log(tree);
 

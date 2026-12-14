@@ -7,23 +7,18 @@ typedef char* tree_node_elem;
 
 enum tree_error_t {
     TREE_OK = 0,
-    NULL_LIST_PTR = 1,
+    NULL_TREE_PTR = 1,
     BAD_CALLOC = 2,
-    BAD_REALLOC = 3,
-    ALREADY_DESTROY = 4,
-    ALREADY_INIT = 5,
-    WRONG_IND = 6,
-    IND_BIGGER_SIZE = 7,
-    SIZE_LESS_0 = 8,
-    WRONG_HEAD = 9,
-    WRONG_TAIL = 10,
-    WRONG_NODE = 11,
-    WRONG_FREE = 12,
-    OPER_WITH_FREE_NODE = 13,
-    DELETE_ZERO_NODE = 14,
-    WRONG_VALUE = 15,
-    BAD_PREV = 16,
-    BAD_NEXT = 17
+    ALREADY_DESTROY = 3,
+    ALREADY_INIT = 4,
+    NULL_NODE = 5,
+    NULL_FILE_POINT = 6,
+    CANNOT_OPEN_FILE = 7,
+    WRONG_RIGHT_PARENTNESS = 8,
+    WRONG_LEFT_PARENTNESS = 9,
+    DAMAGED_LEAF_NODE = 10,
+    TREE_WITH_CYCLE = 11,
+    WRONG_ROOT_PARENT = 12,
 };
 
 struct tree_node_t {
@@ -71,4 +66,17 @@ void print_features(tree_node_t* node, tree_node_t* stop, int* first);
 tree_node_t* find_common_parent(tree_node_t* first, tree_node_t* second);
 tree_node_t* search_elem(tree_node_t* node, const char* value);
 
+tree_error_t tree_verificator(tree_t* tree);
+void tree_dump(tree_t* tree);
+void dump_in_log(tree_t* tree);
+void dump_in_html(tree_t* tree);
+void dump_graph(tree_t* tree);
+void fprintf_invis_edges(FILE* fp, tree_t* tree, tree_node_t* node, size_t* depth);
+void fprintf_nodes(FILE* fp, size_t* visited_nodes, tree_node_t* node, const char* fill_color);
+void fprintf_node(FILE* fp, tree_node_t* node, const char* label_color,
+                  const char* stroke_color, const char* fill_color);
+void fprintf_edge(FILE* fp, tree_node_t* node, tree_node_t* linked_node,
+                  const char* line_status, const char* edge_color, double penwidth, const char* label);
+void dump_error_info(tree_t* tree, FILE* fp);
+void dump_tree_info(tree_t* tree, FILE* fp);
 #endif
