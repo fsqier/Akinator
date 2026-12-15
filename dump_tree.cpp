@@ -2,12 +2,52 @@
 #include "stdlib.h"
 #include "tree.h"
 
-tree_error_t tree_verificator(tree_t* tree) {
+tree_error_t tree_verify(tree_t* tree) {
+    if (tree == NULL) {
+        return NULL_TREE_PTR;
+    }
+
+    if (tree->root == NULL) {
+        return NULL_NODE;
+    }
+
+    tree_error_t error = node_verify(tree->root);
+    return error;
 }
+
+tree_error_t node_verify(tree_node_t* node) {
+    if ((node->left == NULL) != (node->right == NULL)) {
+        return DAMAGED_LEAF_NODE;
+    }
+
+    if (node->value == NULL) {
+        return NULL_NODE_VALUE;
+    }
+
+    tree_error_t error = TREE_OK;
+
+    if (node->right != NULL) {
+        if ((node->right)->parent != node) {
+            return WRONG_RIGHT_PARENTNESS;
+        }
+        error = node_verify(node->right);
+    }
+
+    if (error) return error;
+
+    if (node->left != NULL) {
+        if ((node->left)->parent != node) {
+            return WRONG_LEFT_PARENTNESS;
+        }
+        error = node_verify(node->left);
+    }
+    return error;
+}
+
+#ifdef TREE_DEBUG
 
 void tree_dump(tree_t* tree) {
     dump_in_log(tree);
-
     if (tree == NULL || tree->root == NULL) {
         dump_in_html(tree);
         return;
@@ -23,7 +63,6 @@ void dump_in_log(tree_t* tree) {
     if (log == NULL) {
         return;
     }
-
     fprintf(log, "\n\n");
     fprintf(log, "========================================\n");
     fprintf(log, "               TREE DUMP\n");
@@ -134,6 +173,7 @@ void fprintf_edge(FILE* fp, tree_node_t* node, tree_node_t* linked_node,
 void dump_error_info(tree_t* tree, FILE* fp) {
     fprintf(fp, "\nERROR INFORMATION:\n");
 
+    printf("%d\n", tree->error);
     fprintf(fp, "Error code: %d: %s in %s %s: %d\n", tree->error, error_message[tree->error],
             tree->error_file, tree->error_func, tree->error_line);
 }
@@ -144,3 +184,5 @@ void dump_tree_info(tree_t* tree, FILE* fp) {
             tree->name, tree, tree->birth_func, tree->birth_file, tree->birth_line);
     fprintf(fp, "root pointer = [%p]\n", tree->root);
 }
+
+#endif

@@ -1,31 +1,24 @@
-#include "akinator.cpp"
-#include "akinator.h"
+#include "dump_tree.cpp"
+#include "tree.cpp"
+#include "tree.h"
 
 void print_tree(tree_node_t* node);
 
 int main() {
-    tree_t akinator;
+    tree_t tree;
 
-    tree_init(&akinator);
-    printf("good_init\n");
-    get_tree("tree.txt", &akinator);
-    printf("good get\n");
+    tree_error_t error = TREE_INIT(&tree);
 
-    write_in_file(&akinator, "tree.txt");
-
-    define_mode(&akinator);
-
-    compare_mode(&akinator);
-
-    tree_destroy(&akinator);
-    return 0;
-}
-
-void print_tree(tree_node_t* node) {
-    if (node == NULL) {
-        return;
+    if (error != TREE_OK) {
+        printf("Tree init error: %d\n", error);
+        return 1;
     }
-    printf("%s\n", node->value);
-    print_tree(node->left);
-    print_tree(node->right);
+
+    error = get_tree("tree.txt", &tree);
+
+    tree_dump(&tree);
+    printf("ddd\n");
+    tree_destroy(&tree);
+
+    return 0;
 }
