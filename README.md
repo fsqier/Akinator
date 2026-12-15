@@ -74,7 +74,7 @@ It's physics teacher
 > To show image of graphviz picture Windows will automatically find the application associated with the   .png extension and launch it.
 
 **Example of show tree mode**
-![alt text](image_2.png).
+![alt text](README_IMG/image_2.png).
 
 ### Определение (definition)
 
@@ -233,4 +233,4 @@ root pointer = [00D02CE0]
 
 ### EXAMPLE OF HTML LOG
 
-![alt text](image_1.png)
+![alt text](README_IMG\image_1.png)
