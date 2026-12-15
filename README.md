@@ -233,4 +233,4 @@ root pointer = [00D02CE0]
 
 ### EXAMPLE OF HTML LOG
 
-![alt text](README_IMG\image_1.png)
+![alt text](README_IMG/image_1.png)
