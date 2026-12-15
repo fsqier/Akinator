@@ -1,0 +1,47 @@
+digraph tree
+{
+"00C82CE0" -> "00C81488"  [style = invis, weight = 1000, rank = 28426670545305601];
+"00C81488" -> "00C814B8"  [style = invis, weight = 1000, rank = 8563781548292177922];
+"00C814B8" -> "00C814E8"  [style = invis, weight = 1000, rank = 28426464386875395];
+"00C814B8" -> "00C81518"  [style = invis, weight = 1000, rank = 28426464386875396];
+"00C81488" -> "00C81550"  [style = invis, weight = 1000, rank = 8563781548292177925];
+"00C81550" -> "00C81580"  [style = invis, weight = 1000, rank = 28426464386875398];
+"00C81550" -> "00C81598"  [style = invis, weight = 1000, rank = 28426464386875399];
+"00C81598" -> "00C815D0"  [style = invis, weight = 1000, rank = 28426258228445192];
+"00C81598" -> "00C815F8"  [style = invis, weight = 1000, rank = 28426258228445193];
+"00C82CE0" -> "00C81620"  [style = invis, weight = 1000, rank = 28426670545305610];
+"00C81620" -> "00C81720"  [style = invis, weight = 1000, rank = 8563781548292177931];
+"00C81620" -> "00C816C0"  [style = invis, weight = 1000, rank = 8563781548292177932];
+"00C816C0" -> "00C81738"  [style = invis, weight = 1000, rank = 28426464386875405];
+"00C816C0" -> "00C817C8"  [style = invis, weight = 1000, rank = 28426464386875406];
+node [shape = doubleoctagon, fontsize = 28, fontname = "Helvetica-Bold", style = "bold", style = filled, fontcolor = "#FFFF00", fillcolor = "#ff0000"]
+   "00C82CE0" [style = filled, fontcolor = "#000000", fillcolor = "#c890f6", color = "#000000", shape = Mrecord, label = " {data = it's human | {left_node = 00C81488 | right_node = 00C81620} | {node = 00C82CE0 | parent_node =  00000000}} "];
+   "00C82CE0" -> "00C81620" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C81620" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = It's feeling | {left_node = 00C81720 | right_node = 00C816C0} | {node = 00C81620 | parent_node =  00C82CE0}} "];
+   "00C81620" -> "00C816C0" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C816C0" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = It has long ears | {left_node = 00C81738 | right_node = 00C817C8} | {node = 00C816C0 | parent_node =  00C81620}} "];
+   "00C816C0" -> "00C817C8" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C817C8" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = Poltorashka | {left_node = 00000000 | right_node = 00000000} | {node = 00C817C8 | parent_node =  00C816C0}} "];
+   "00C816C0" -> "00C81738" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C81738" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = Rabbit | {left_node = 00000000 | right_node = 00000000} | {node = 00C81738 | parent_node =  00C816C0}} "];
+   "00C81620" -> "00C81720" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C81720" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = Love | {left_node = 00000000 | right_node = 00000000} | {node = 00C81720 | parent_node =  00C81620}} "];
+   "00C82CE0" -> "00C81488" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C81488" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = it's girl | {left_node = 00C814B8 | right_node = 00C81550} | {node = 00C81488 | parent_node =  00C82CE0}} "];
+   "00C81488" -> "00C81550" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C81550" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = It's teacher | {left_node = 00C81580 | right_node = 00C81598} | {node = 00C81550 | parent_node =  00C81488}} "];
+   "00C81550" -> "00C81598" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C81598" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = It's has bad habits | {left_node = 00C815D0 | right_node = 00C815F8} | {node = 00C81598 | parent_node =  00C81550}} "];
+   "00C81598" -> "00C815F8" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C815F8" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = Stepa | {left_node = 00000000 | right_node = 00000000} | {node = 00C815F8 | parent_node =  00C81598}} "];
+   "00C81598" -> "00C815D0" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C815D0" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = Vitalya | {left_node = 00000000 | right_node = 00000000} | {node = 00C815D0 | parent_node =  00C81598}} "];
+   "00C81550" -> "00C81580" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C81580" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = DED | {left_node = 00000000 | right_node = 00000000} | {node = 00C81580 | parent_node =  00C81550}} "];
+   "00C81488" -> "00C814B8" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C814B8" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = It's small | {left_node = 00C814E8 | right_node = 00C81518} | {node = 00C814B8 | parent_node =  00C81488}} "];
+   "00C814B8" -> "00C81518" [dir = both, color = "#55c3dc", penwidth = 1, label = "yes"];
+   "00C81518" [style = filled, fontcolor = "#000000", fillcolor = "#93d7e6", color = "#000000", shape = Mrecord, label = " {data = Sofia Pshenichnaya | {left_node = 00000000 | right_node = 00000000} | {node = 00C81518 | parent_node =  00C814B8}} "];
+   "00C814B8" -> "00C814E8" [dir = both, color = "#93c63a", penwidth = 1, label = "no"];
+   "00C814E8" [style = filled, fontcolor = "#000000", fillcolor = "#ccee91", color = "#000000", shape = Mrecord, label = " {data = Sofia Uryvajeva | {left_node = 00000000 | right_node = 00000000} | {node = 00C814E8 | parent_node =  00C814B8}} "];
+}

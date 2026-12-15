@@ -397,3 +397,32 @@ tree_node_t* search_elem(tree_node_t* node, const char* value) {
 
     return search_elem(node->right, value);
 }
+
+tree_error_t start_game(tree_t* tree) {
+    int mode = 0;
+    tree_error_t error = TREE_OK;
+    CHECK_TREE(tree);
+
+    while (mode != 5) {
+        printf("Hi! Choose game Mode:\n");
+        printf("Guess mode(1)\tCompare mode(2)\nDefine mode(3)\tShow tree(4)\nExit(5)\n");
+        scanf("%d", &mode);
+        getchar();
+        if (mode < 1 || mode > 5) {
+            printf("Please, write correct num");
+            continue;
+        }
+        if (mode == 1) {
+            error = guess_mode(tree);
+        } else if (mode == 2) {
+            error = compare_mode(tree);
+        } else if (mode == 3) {
+            error = define_mode(tree);
+        } else if (mode == 4) {
+            error = show_tree(tree);
+        }
+        if (error) {
+            return error;
+        }
+    }
+}
